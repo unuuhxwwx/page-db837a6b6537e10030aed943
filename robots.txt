@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://t04w.cn/sitemap.xml

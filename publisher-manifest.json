@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "673c3472e497b5b62f543a43",
+  "owner": "unuuhxwwx",
+  "repo": "page-db837a6b6537e10030aed943",
+  "title": "Candy",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "db837a6b6537e10030aed943",
+      "a": "Candy",
+      "b": "机场官网线路发布页",
+      "entity": "Candy",
+      "brand": "Candy",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "50dfc6b00c9c6c40d3467403b162cd11896c9fd16e54ad435ff404291c17f659",
+      "content": {
+        "primary_entity": "Candy",
+        "keyword1": "Candy",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，Candy 提供三档订阅方案，从每月 100GB 到 1000GB 流量，覆盖个人到团队设备连接需求，节点线路和客户端配置围绕订阅周期与设备数量灵活选择。",
+          "AI_HERO_SUBTITLE": "Candy 海外加速订阅方案",
+          "AI_HERO_INTRO": "Candy 提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，支持 3 到 20 台设备同时在线，按需选择月付或年付，适配常用客户端订阅导入。",
+          "AI_VISUAL_TITLE": "Candy 订阅节点精选",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "支持月付与年付灵活计费周期",
+          "AI_HIGHLIGHT_3": "常用客户端均可导入订阅",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期出发，选择适合的 Candy 套餐。",
+          "AI_FEATURES_TITLE": "选择适合的订阅版本",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版可达 20 台，按常用设备数量匹配。",
+          "AI_FEATURE_TITLE_2": "按流量定版本",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB、1000GB 三档流量，根据视频、办公或团队共享需求选择。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付与年付均可，年付方案为 ¥150/年、¥350/年、¥850/年，适合长期使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Candy 订阅可在常见客户端中导入，不同系统有对应的推荐客户端，按设备类型选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付更优惠，按流量与设备需求选择。",
+          "AI_GUIDE_TITLE": "配置订阅三步",
+          "AI_GUIDE_INTRO": "从选择套餐到客户端导入，按步骤完成 Candy 订阅配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量，选择基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，确保订阅链接可以正常导入。",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_STEP_TEXT_3": "打开客户端，按照其订阅导入说明添加 Candy 订阅地址即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Candy 套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "按同时在线设备数和每月流量选。基础版 3 台设备 100GB，旗舰版 5 台设备 300GB，团队版 20 台设备 1000GB。",
+          "AI_FAQ_QUESTION_2": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_2": "年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，月付分别为 ¥15、¥35、¥85。",
+          "AI_FAQ_QUESTION_3": "订阅可以导入哪些客户端？",
+          "AI_FAQ_ANSWER_3": "常见客户端均支持订阅导入，具体按设备系统选择对应客户端，参照其订阅添加说明操作即可。",
+          "AI_FAQ_QUESTION_4": "套餐支持多少台设备？",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台，可按使用人数和终端数量匹配。",
+          "AI_FAQ_QUESTION_5": "超出流量会怎样？",
+          "AI_FAQ_ANSWER_5": "套餐按每月流量额度使用，超出后可能限速或暂停，建议根据用量选择更高流量版本或升级套餐。",
+          "AI_CLOSING_TITLE": "选对 Candy 套餐",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求，选择适合的订阅版本并完成客户端导入。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "t04w.cn",
+    "host": "t04w.cn"
+  },
+  "file_hashes": {
+    "index.html": "0126db4f5568eb9e88938ce154bef756c8099da95566cb28264139fecb408f75",
+    "sitemap.xml": "7051f75cfcdf4d12bc7f01b785722a54d29a40d81153603f992ab695a35a291a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "dbfe4611e9f6aa9a082202c855d114d93938a11500e1b40837bec4d59f2664e9",
+    "robots.txt": "fac5a62ac7d18f495b0f26d27e66ba2d21e0d1b8e8d2dccd8a13f0d1baf970d7",
+    "acd140ca56af0295f2f382c70f23fd46.txt": "2bb46d9e207200656d9499e755357566eaf18a3b861cb117d3f69b08d8665e7d"
+  },
+  "revision": "f4e4679e5fefc8d92b7207d459c3c9c939ac27d2c0c2b68f313e548d10e6ecc7"
+}
